@@ -17,7 +17,7 @@ export default function LinkCard({ id, title, url }: LinkItem) {
       onAuxClick={(event) => {
         if (event.button === 1) recordClick(); // 휠 클릭
       }}
-      className="flex min-h-16 w-full items-center justify-center rounded-xl border border-stone-300 bg-white px-5 py-4 text-center font-medium transition-colors hover:border-green-700 hover:bg-green-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-green-700"
+      className="flex min-h-16 w-full items-center justify-center rounded-3xl border border-white/70 bg-white/40 px-6 py-4 text-center font-semibold tracking-tight shadow-[0_8px_24px_-8px_rgb(45_85_150/0.18),inset_0_1px_0_rgb(255_255_255/0.8)] backdrop-blur-xl transition-colors duration-300 hover:bg-white/65 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-slate-700"
     >
       {title}
     </a>

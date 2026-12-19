@@ -7,13 +7,13 @@ export type LinkItem = {
   url: string;
 };
 
-// TODO: 아래는 보여주기용 더미 값입니다. 실제 내용으로 바꾸세요.
 export const profile = {
-  name: "홍길동",
-  bio: "세계 최강 바이브코더",
-  image: "/profile.svg",
+  name: "노개발",
+  bio: "풀스택 여포 | 요즘에는 AI 개발에 관심이 많아요",
+  image: "/profile.webp",
 };
 
+// TODO: 아래 링크는 보여주기용 더미 값입니다. 실제 주소로 바꾸세요.
 export const links: LinkItem[] = [
   { id: "github", title: "GitHub", url: "https://github.com/" },
   { id: "linkedin", title: "LinkedIn", url: "https://www.linkedin.com/" },

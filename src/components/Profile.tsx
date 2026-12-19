@@ -11,10 +11,10 @@ export default function Profile({ name, bio, image }: ProfileProps) {
         width={176}
         height={176}
         preload
-        className="size-44 rounded-full object-cover"
+        className="size-36 rounded-full object-cover shadow-[0_20px_40px_-12px_rgb(45_85_150/0.45),0_4px_10px_rgb(45_85_150/0.12)] ring-4 ring-white/80"
       />
-      <h1 className="mt-6 text-2xl font-bold">{name}</h1>
-      <p className="mt-2 text-stone-600">{bio}</p>
+      <h1 className="mt-7 text-[1.75rem] leading-tight font-bold tracking-tight">{name}</h1>
+      <p className="mt-3 text-[0.95rem] leading-relaxed text-balance text-slate-600">{bio}</p>
     </header>
   );
 }
