@@ -11,10 +11,9 @@ export async function POST(
   }
 
   try {
-    await incrementClick(id);
+    return Response.json({ count: await incrementClick(id) });
   } catch (error) {
     console.error("클릭 수 저장 실패:", error);
     return Response.json({ error: "클릭 수를 저장하지 못했습니다." }, { status: 503 });
   }
-  return new Response(null, { status: 204 });
 }
